@@ -1,0 +1,233 @@
+{
+  "metadata": {
+    "title": "Parousia Mission",
+    "description": "Restoring lives through health, training, agriculture, and media ministry in Ethiopia."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "programs": "Programs",
+    "news": "News",
+    "donate": "Donate",
+    "contact": "Contact",
+    "health": "Health",
+    "training": "Training",
+    "agriculture": "Agriculture",
+    "media": "Media",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "getInvolved": "Get Involved",
+    "donateNow": "Donate Now",
+    "contactUs": "Contact Us",
+    "viewAllNews": "View All News",
+    "readMore": "Read More",
+    "backToNews": "Back to News",
+    "phone": "+251 94 084 5446"
+  },
+  "home": {
+    "hero": {
+      "tagline": "Preparing hearts for eternity",
+      "title": "Restoring body, mind, and spirit in Ethiopia",
+      "subtitle": "Parousia Mission promotes the harmonious development of the physical, mental, social, and spiritual individual through vocational training, healthy living, academic enrichment, and spiritual growth.",
+      "scripture": "1 Thessalonians 5:23"
+    },
+    "stats": {
+      "programs": "Active Programs",
+      "programsCount": "15+",
+      "ministries": "Ministry Areas",
+      "ministriesCount": "4",
+      "communities": "Communities Served",
+      "communitiesCount": "20+",
+      "missionaries": "Missionaries Trained",
+      "missionariesCount": "100+"
+    },
+    "whatWeDo": {
+      "title": "What We Do",
+      "subtitle": "A holistic approach to mission — meeting people where they are and walking with them toward wholeness."
+    },
+    "programs": {
+      "yearRoundMission": "Year-round missionary program",
+      "mobileTraining": "Mobile training school",
+      "rise": "Regain Incorporated Synergy Evangelism (R.I.S.E)",
+      "naturalTreatment30": "30-day natural treatment",
+      "longTermTreatment": "Long-term natural treatment",
+      "followUpTreatment": "Follow-up treatment",
+      "communityService": "Community service",
+      "agricultureProgram": "Agriculture program",
+      "bakery": "Bakery",
+      "farmProducts": "Farm products",
+      "christianMedia": "Christian media",
+      "parousiaEnterprise": "Parousia Enterprise",
+      "healthExpo": "Health expo",
+      "literatureEvangelism": "Literature evangelism",
+      "mediaEvangelism": "Media evangelism",
+      "prisonService": "Prison service",
+      "trainingChildren": "Training children",
+      "familyCounseling": "Family counseling",
+      "childrenGuidance": "Counseling on children guidance"
+    },
+    "ministries": {
+      "title": "Our Ministries",
+      "subtitle": "Four pillars of service reaching communities across Ethiopia."
+    },
+    "news": {
+      "title": "Latest News",
+      "subtitle": "Stories from the field — events, outreaches, and lives transformed."
+    },
+    "scripture": {
+      "verse": "May God himself, the God of peace, sanctify you through and through. May your whole spirit, soul and body be kept blameless at the coming of our Lord Jesus Christ.",
+      "reference": "1 Thessalonians 5:23 (NIV)"
+    },
+    "cta": {
+      "title": "Partner with us in mission",
+      "subtitle": "Your support helps train missionaries, heal communities, and spread hope across Ethiopia."
+    }
+  },
+  "about": {
+    "title": "About Parousia Mission",
+    "subtitle": "A ministry designed to restore mankind to God's image",
+    "mission": {
+      "title": "Our Mission",
+      "body": "Parousia is a ministry designed to aid in the restoration of mankind to God's image and help people prepare mentally, physically, and spiritually for eternity. We believe true transformation happens when body, mind, and spirit are nurtured together."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "body": "We envision communities across Ethiopia where every individual has access to holistic health, practical skills, spiritual guidance, and the support needed to live a life of purpose and service."
+    },
+    "values": {
+      "title": "What Guides Us",
+      "holistic": {
+        "title": "Holistic Care",
+        "body": "We address physical, mental, social, and spiritual needs — never one at the expense of another."
+      },
+      "service": {
+        "title": "Service First",
+        "body": "Every program is built around meeting real community needs with compassion and practical action."
+      },
+      "education": {
+        "title": "True Education",
+        "body": "We combine academic learning with hands-on vocational training that builds character and skill."
+      },
+      "hope": {
+        "title": "Eternal Hope",
+        "body": "Our work points toward the soon coming of Christ and the complete restoration of all things."
+      }
+    }
+  },
+  "programsHub": {
+    "title": "Our Programs",
+    "subtitle": "Four interconnected ministries working together to transform lives and communities across Ethiopia."
+  },
+  "programs": {
+    "health": {
+      "title": "Health Ministry",
+      "subtitle": "Natural treatments and lifestyle education for lasting wellness",
+      "overview": "Each health guest is individually assessed to determine the best course of action. Based on a private consultation with our staff, guests are placed in the program that best fits their individual needs. We are committed to introducing simple lifestyle modifications that become part of everyday life.",
+      "mission": "Our mission is their health and lifestyle.",
+      "services": {
+        "expo": "Health Expo",
+        "consultations": "Health Consultations",
+        "lectures": "Health Lectures",
+        "treatments": "Different Treatments",
+        "cooking": "Cooking Classes",
+        "sanitarium": "Sanitarium",
+        "restaurant": "Healthful Restaurant",
+        "products": "Healthy Products"
+      }
+    },
+    "training": {
+      "title": "Training Ministry",
+      "subtitle": "Equipping missionaries for a lifetime of service",
+      "overview": "This is manifested through academic programs and vigorous practical training through Regain Incorporated Synergy Evangelism (R.I.S.E). These programs focus on preparing missionary students for a life of service both in and outside of the ministry, striving to carry out the Great Commission Christ has given.",
+      "services": {
+        "yearRound": "Year-round training — every Sunday at Filwoha SDA Church",
+        "summerYouth": "Summer training for youth",
+        "summerVocational": "Summer vocational training for children",
+        "church": "Church training",
+        "communityHealth": "Community health training",
+        "sdaSchools": "Training for students at SDA schools"
+      }
+    },
+    "agriculture": {
+      "title": "Agriculture Ministry",
+      "subtitle": "Work-study programs that build skill, character, and self-support",
+      "overview": "Our educational work-study program is designed to accomplish two practical things: honest work and supporting income. These teach fundamental principles in self-supporting work, help balance character, and instill diligence and dedication to duty. Missionaries develop trades they can use long after departing the training program.",
+      "location": "Parousia is located in a rural district that provides the perfect opportunity for our garden to be developed into a farm.",
+      "services": {
+        "education": "True education course",
+        "labour": "Manual labour",
+        "market": "Sunday market for the community at harvest — every 4 months"
+      }
+    },
+    "media": {
+      "title": "Media Ministry",
+      "subtitle": "Proclaiming hope through Christian media and evangelism",
+      "overview": "The objective of this ministry is to proclaim the hope in the soon coming of Christ and the message of the three angels found in Revelation 14:6–12. We deliver the health message and true education for the spiritual, mental, and physical development of every person to become disciples and ambassadors of Christ.",
+      "services": {
+        "christianMedia": "Christian media production",
+        "literature": "Literature evangelism",
+        "mediaEvangelism": "Media evangelism",
+        "healthMessage": "Health message outreach",
+        "prison": "Prison service media"
+      }
+    },
+    "cta": {
+      "title": "Want to support this ministry?",
+      "subtitle": "Your partnership helps us reach more communities with health, training, and hope."
+    }
+  },
+  "news": {
+    "title": "News & Updates",
+    "subtitle": "Stories from our missionaries and communities across Ethiopia.",
+    "empty": "No news posts yet. Check back soon!",
+    "publishedOn": "Published on"
+  },
+  "donate": {
+    "title": "Support the Mission",
+    "subtitle": "Your generosity fuels health programs, missionary training, and community outreach across Ethiopia.",
+    "why": {
+      "title": "Why Give?",
+      "body": "Parousia Mission operates through the faithful support of partners like you. Every gift helps provide natural health treatments, train the next generation of missionaries, sustain our agriculture work-study program, and spread the gospel through media ministry.",
+      "health": "Fund health expos and natural treatments for those who cannot afford care",
+      "training": "Support missionary training programs at Filwoha SDA Church and beyond",
+      "agriculture": "Help develop our farm and community Sunday markets",
+      "media": "Enable Christian media production and literature evangelism"
+    },
+    "methods": {
+      "title": "Ways to Give",
+      "online": "Give Online",
+      "onlineDesc": "Make a secure donation through our online giving platform.",
+      "bank": "Bank Transfer",
+      "bankDesc": "Contact us for bank transfer details within Ethiopia.",
+      "contact": "Contact for Details"
+    },
+    "placeholder": "Donation link coming soon — contact us to give today."
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "We would love to hear from you. Reach out about volunteering, partnerships, or learning more about our mission.",
+    "phone": "Phone",
+    "social": "Follow Us",
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "Your full name",
+      "email": "Email Address",
+      "emailPlaceholder": "you@example.com",
+      "message": "Message",
+      "messagePlaceholder": "How can we help you?",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "Thank you! Your message has been sent.",
+      "error": "Something went wrong. Please try again or call us directly."
+    }
+  },
+  "footer": {
+    "tagline": "Restoring lives through holistic ministry in Ethiopia.",
+    "programs": "Programs",
+    "connect": "Connect",
+    "rights": "All rights reserved."
+  }
+}
