@@ -7,6 +7,7 @@
     "home": "Home",
     "about": "About",
     "programs": "Programs",
+    "schedules": "Schedules",
     "news": "News",
     "donate": "Donate",
     "contact": "Contact",
@@ -15,7 +16,13 @@
     "agriculture": "Agriculture",
     "media": "Media",
     "openMenu": "Open menu",
-    "closeMenu": "Close menu"
+    "closeMenu": "Close menu",
+    "aboutMenu": {
+      "overview": "Overview",
+      "whoWeAre": "Who We Are",
+      "beliefs": "Our Beliefs",
+      "staff": "Staff & Leadership"
+    }
   },
   "common": {
     "learnMore": "Learn More",
@@ -23,6 +30,7 @@
     "donateNow": "Donate Now",
     "contactUs": "Contact Us",
     "viewAllNews": "View All News",
+    "viewAllSchedules": "View All Schedules",
     "readMore": "Read More",
     "backToNews": "Back to News",
     "phone": "+251 94 084 5446"
@@ -86,9 +94,35 @@
       "subtitle": "Your support helps train missionaries, heal communities, and spread hope across Ethiopia."
     }
   },
+  "aboutHub": {
+    "title": "About Parousia Mission",
+    "subtitle": "Learn who we are, what we believe, and the team behind our mission",
+    "intro": "Parousia Mission is a holistic missionary organization serving communities across Ethiopia through health, training, agriculture, and media ministry. We exist to restore body, mind, and spirit — preparing people for eternity.",
+    "learnMore": "Learn more",
+    "sections": {
+      "whoWeAre": {
+        "title": "Who We Are",
+        "desc": "Our mission, vision, and the values that guide everything we do."
+      },
+      "beliefs": {
+        "title": "Our Beliefs",
+        "desc": "The biblical foundations that shape our ministry and message."
+      },
+      "staff": {
+        "title": "Staff & Leadership",
+        "desc": "Meet the team coordinating our four ministry areas across Ethiopia."
+      }
+    }
+  },
   "about": {
     "title": "About Parousia Mission",
     "subtitle": "A ministry designed to restore mankind to God's image",
+    "whoWeAre": {
+      "title": "Who We Are",
+      "subtitle": "Restoring mankind to God's image — mentally, physically, and spiritually",
+      "quote": "The harmonious development of the physical, the mental, and the spiritual powers prepares the student for any position of trust.",
+      "quoteSource": "Ellen G. White, Education"
+    },
     "mission": {
       "title": "Our Mission",
       "body": "Parousia is a ministry designed to aid in the restoration of mankind to God's image and help people prepare mentally, physically, and spiritually for eternity. We believe true transformation happens when body, mind, and spirit are nurtured together."
@@ -185,6 +219,65 @@
     "empty": "No news posts yet. Check back soon!",
     "publishedOn": "Published on"
   },
+  "beliefs": {
+    "title": "Our Beliefs",
+    "subtitle": "Biblical foundations that guide our ministry in Ethiopia",
+    "intro": "Parousia Mission is rooted in the Scriptures and the Advent message. We believe in preparing people holistically — body, mind, and spirit — for the soon coming of Christ.",
+    "items": {
+      "scripture": {
+        "title": "The Bible",
+        "body": "We believe the Bible is the inspired Word of God and the final authority for faith and practice. All our ministries are grounded in its teachings."
+      },
+      "salvation": {
+        "title": "Salvation Through Christ",
+        "body": "We believe salvation is a gift of grace through faith in Jesus Christ alone, and that every person is called to a transformed life of obedience and love."
+      },
+      "secondComing": {
+        "title": "The Second Coming",
+        "body": "We believe in the literal, visible, and imminent return of Jesus Christ — the blessed hope that gives purpose to all our missionary work."
+      },
+      "holisticHealth": {
+        "title": "Holistic Health",
+        "body": "We believe God desires wholeness for every person — spirit, soul, and body (1 Thessalonians 5:23). Natural remedies, lifestyle education, and trust in God form the foundation of our health ministry."
+      },
+      "trueEducation": {
+        "title": "True Education",
+        "body": "We believe education should develop the whole person — intellectual, physical, and spiritual — preparing students for service in this life and for eternity."
+      },
+      "threeAngels": {
+        "title": "The Three Angels' Messages",
+        "body": "We believe in proclaiming the everlasting gospel and the messages of Revelation 14:6–12 — calling all people to worship the Creator and prepare for Christ's return."
+      },
+      "service": {
+        "title": "Service & Mission",
+        "body": "We believe every believer is called to the Great Commission — sharing the gospel through practical service, literature evangelism, and community outreach."
+      },
+      "selfSupport": {
+        "title": "Self-Supporting Ministry",
+        "body": "We believe in the dignity of honest work. Our agriculture and enterprise programs teach self-supporting principles that sustain ministry and build character."
+      }
+    },
+    "closingQuote": "And this gospel of the kingdom will be preached in the whole world as a testimony to all nations, and then the end will come.",
+    "closingReference": "Matthew 24:14 (NIV)"
+  },
+  "staff": {
+    "title": "Staff & Leadership",
+    "subtitle": "The team behind Parousia Mission's four ministry areas",
+    "intro": "Our staff coordinates health, training, agriculture, and media ministries — working together to restore lives and communities across Ethiopia.",
+    "note": "Staff names and photos can be updated as the team grows. Contact us to learn more about serving with Parousia Mission."
+  },
+  "schedules": {
+    "title": "Program Schedules",
+    "subtitle": "Upcoming events, recurring programs, and seasonal training",
+    "homeTitle": "Upcoming Programs",
+    "homeSubtitle": "Join us for training, health outreaches, and community events across Ethiopia.",
+    "intro": "Parousia Mission runs year-round programs and seasonal events. Check below for upcoming schedules — dates and venues may be updated, so contact us to confirm.",
+    "status": {
+      "upcoming": "Upcoming",
+      "recurring": "Recurring",
+      "seasonal": "Seasonal"
+    }
+  },
   "donate": {
     "title": "Support the Mission",
     "subtitle": "Your generosity fuels health programs, missionary training, and community outreach across Ethiopia.",
@@ -198,11 +291,28 @@
     },
     "methods": {
       "title": "Ways to Give",
-      "online": "Give Online",
-      "onlineDesc": "Make a secure donation through our online giving platform.",
-      "bank": "Bank Transfer",
-      "bankDesc": "Contact us for bank transfer details within Ethiopia.",
-      "contact": "Contact for Details"
+      "subtitle": "Choose the method that works best for you — locally in Ethiopia or internationally.",
+      "contact": "Contact for Details",
+      "paypal": {
+        "title": "Donate via PayPal",
+        "desc": "Make a secure online donation through PayPal from anywhere in the world."
+      },
+      "mobileMoney": {
+        "title": "Mobile Money",
+        "desc": "Send a gift via Telebirr, CBE Birr, or other mobile money services in Ethiopia."
+      },
+      "bank": {
+        "title": "Bank Transfer",
+        "desc": "Transfer directly to our bank account within Ethiopia. Contact us for account details."
+      },
+      "international": {
+        "title": "International Giving",
+        "desc": "Outside Ethiopia? Contact us for wire transfer, Zelle, or other international giving options."
+      }
+    },
+    "taxNote": {
+      "title": "Questions about giving?",
+      "body": "We're happy to provide receipts, bank details, or guidance on the best way to support from your country. Reach out and we'll respond as soon as possible."
     },
     "placeholder": "Donation link coming soon — contact us to give today."
   },
@@ -226,8 +336,11 @@
   },
   "footer": {
     "tagline": "Restoring lives through holistic ministry in Ethiopia.",
+    "about": "About",
     "programs": "Programs",
     "connect": "Connect",
+    "email": "Email",
+    "address": "Address",
     "rights": "All rights reserved."
   }
 }

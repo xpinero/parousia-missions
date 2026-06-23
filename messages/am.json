@@ -7,6 +7,7 @@
     "home": "መነሻ",
     "about": "ስለ እኛ",
     "programs": "ፕሮግራሞች",
+    "schedules": "መርሃ ግብር",
     "news": "ዜና",
     "donate": "ለግስ",
     "contact": "ያግኙን",
@@ -15,7 +16,13 @@
     "agriculture": "ግብርና",
     "media": "ሚዲያ",
     "openMenu": "ምናሌ ክፈት",
-    "closeMenu": "ምናሌ ዝጋ"
+    "closeMenu": "ምናሌ ዝጋ",
+    "aboutMenu": {
+      "overview": "አጠቃላይ",
+      "whoWeAre": "እኛ ማን ነን",
+      "beliefs": "የእምነታችን",
+      "staff": "ሰራተኞች"
+    }
   },
   "common": {
     "learnMore": "ተጨማሪ ይወቁ",
@@ -23,6 +30,7 @@
     "donateNow": "አሁን ይለግሱ",
     "contactUs": "ያግኙን",
     "viewAllNews": "ሁሉንም ዜናዎች ይመልከቱ",
+    "viewAllSchedules": "ሁሉንም መርሃ ግብር ይመልከቱ",
     "readMore": "ተጨማሪ ያንብቡ",
     "backToNews": "ወደ ዜና ተመለስ",
     "phone": "+251 94 084 5446"
@@ -86,9 +94,35 @@
       "subtitle": "ድጋፍዎ ሚስዮናሪዎችን ማሰልጠን፣ ማህበረሰቦችን ማከም እና ተስፋን በኢትዮጵያ ሁሉ ማሰራጨት ይረዳል።"
     }
   },
+  "aboutHub": {
+    "title": "ስለ ፓሮዥያ ሚሽን",
+    "subtitle": "እኛ ማን ነን፣ ምን እንደምናምን እና ቡድኑን ይወቁ",
+    "intro": "ፓሮዥያ ሚሽን በኢትዮጵያ ውስጥ በጤና፣ በስልጠና፣ በግብርና እና በሚዲያ አገልግሎት ማህበረሰቦችን የሚያገለግል የተሟላ ሚስዮናሪ ድርጅት ነው።",
+    "learnMore": "ተጨማሪ ይወቁ",
+    "sections": {
+      "whoWeAre": {
+        "title": "እኛ ማን ነን",
+        "desc": "ተልዕኳችን፣ ራዕያችን እና የሚመሩنا ዋጋዎች።"
+      },
+      "beliefs": {
+        "title": "የእምነታችን",
+        "desc": "አገልግሎታችንን የሚያስተካክሉ የመጽሐፍ ቅዱስ መሠረቶች።"
+      },
+      "staff": {
+        "title": "ሰራተኞች እና አ leadership",
+        "desc": "በኢትዮጵያ አራቱን የአገልግሎት ዘርፎች የሚያስተባብሩ ቡድን።"
+      }
+    }
+  },
   "about": {
     "title": "ስለ ፓሮዥያ ሚሽን",
     "subtitle": "ሰውን ወደ የእግዚአብሔር ምስል ለማስመለስ የተነደፈ ሚኒስትሪ",
+    "whoWeAre": {
+      "title": "እኛ ማን ነን",
+      "subtitle": "ሰውን ወደ የእግዚአብሔር ምስል — በአእምሮ፣ በአካል እና በመንፈስ ማስመለስ",
+      "quote": "የአካላዊ፣ የአእምሮዊ እና የመንፈሳዊ ኃይሎች ስምምነት ያለው እድገት ተማሪውን ለማንኛውም የእምነት ቦታ ያዘጋጃል።",
+      "quoteSource": "Ellen G. White, Education"
+    },
     "mission": {
       "title": "ተልዕኳችን",
       "body": "ፓሮዥያ ሰውን ወደ የእግዚአብሔር ምስል ለማስመለስ እና ሰዎችን በአእምሮ፣ በአካል እና በመንፈስ ለዘላለም እንዲዘጋጁ የሚረዳ ሚኒስትሪ ነው። እውነተኛ ለውጥ አካል፣ አእምሮ እና መንፈስ በአንድ ጊዜ ሲታነጹ ይከሰታል ብለን እናምናለን።"
@@ -185,26 +219,102 @@
     "empty": "ገና ዜና የለም። በቅርቡ ይመለከቱ!",
     "publishedOn": "የታተመው በ"
   },
+  "beliefs": {
+    "title": "የእምነታችን",
+    "subtitle": "በኢትዮጵያ አገልግሎታችንን የሚመሩ የመጽሐፍ ቅዱስ መሠረቶች",
+    "intro": "ፓሮዥያ ሚሽን በመጽሐፍ ቅዱስ እና በአድቬንት መልዕክት ላይ የተመሰረተ ነው። ሰዎችን በአካል፣ በአእምሮ እና በመንፈስ ለክርስቶስ ቅርብ መምጣት እንዲዘጋጁ እናምናለን።",
+    "items": {
+      "scripture": {
+        "title": "መጽሐፍ ቅዱስ",
+        "body": "መጽሐፍ ቅዱስ የእግዚአብሔር inspired Word እና ለእምነትና ለተግባር የመጨረሻ authority መሆኑን እናምናለን።"
+      },
+      "salvation": {
+        "title": "በክርስቶስ የድነት",
+        "body": "ድነት በኢየሱስ ክርስቶስ በኩል በሥጋ በእምነት የሚሰጥ gift እንደሆነ እናምናል።"
+      },
+      "secondComing": {
+        "title": "የሁለተኛው መምጣት",
+        "body": "በኢየሱስ ክርስቶስ literal፣ visible እና imminent return እንደሚመጣ እናምናል።"
+      },
+      "holisticHealth": {
+        "title": "የተሟላ ጤና",
+        "body": "እግዚአብሔር ለእያንዳንዱ ሰው ሙላት — መንፈስ፣ ነፍስ እና አካል (1 ተሰሎንቄ 5:23) እንደሚፈልግ እናምናል።"
+      },
+      "trueEducation": {
+        "title": "እውነተኛ ትምህርት",
+        "body": "ትምህርት ሙሉ ሰውን — intellectually፣ physically እና spiritually — ለአገልግሎት እንደሚያዘጋጅ እናምናል።"
+      },
+      "threeAngels": {
+        "title": "የሦስቱ መላእክታት መልዕክት",
+        "body": "ዘላለማዊ ወንጌልን እና ራዕይ 14:6-12 መልዕክቶችን ማውራት እናምናለን።"
+      },
+      "service": {
+        "title": "አገልግሎት እና ተልዕኮ",
+        "body": "እያንዳንዱ believer Great Commission መራመድ እንደሚጠየቅ — በተግባራዊ አገልግሎት ወንጌልን ማጋራት።"
+      },
+      "selfSupport": {
+        "title": "ራስን የሚደግፍ አገልግሎት",
+        "body": "በእውነተኛ ስራ dignity እንደሚኖረው እናምናለን። ግብርና ፕሮግራሞች self-supporting principles ያስተማራሉ።"
+      }
+    },
+    "closingQuote": "የመንግሥቱም ወንጌል በዓለም ሁሉ ለሁሉም ሕዝቦች ምስክርነት ይሰራጫልና፥ ከዚያም ይገባል።",
+    "closingReference": "ማቴ 24:14"
+  },
+  "staff": {
+    "title": "ሰራተኞች እና አመራር",
+    "subtitle": "በፓሮዥያ ሚሽን አራት የአገልግሎት ዘርፎችን የሚያስተባብሩ ቡድን",
+    "intro": "ሰራተኞቻችን ጤና፣ ስልጠና፣ ግብርና እና ሚዲያ አገልግሎቶችን ያስተባብራሉ።",
+    "note": "የሰራተኞች ስሞች እና ፎቶዎች ቡድን ሲ grows ሊ refresh ሊቻሉ ይችላሉ።"
+  },
+  "schedules": {
+    "title": "የፕሮግራም መርሃ ግብር",
+    "subtitle": "ቀጣይ events፣ recurring ፕሮግራሞች እና seasonal training",
+    "homeTitle": "ቀጣይ ፕሮግራሞች",
+    "homeSubtitle": "በኢትዮጵያ ስልጠና፣ የጤና outreach እና community events ይቀላቀሉ።",
+    "intro": "ፓሮዥያ ሚሽን ዓመታዊ ፕሮግራሞች እና seasonal events ያካሄዳል። ቀኖች ሊ refresh ሊቻሉ እንደሆነ ለ confirmation ያግኙን።",
+    "status": {
+      "upcoming": "ቀጣይ",
+      "recurring": "የሁልጊዜ",
+      "seasonal": "የ موسم"
+    }
+  },
   "donate": {
     "title": "ሚሽኑን ይደግፉ",
     "subtitle": "በሰጦችነትዎ በኢትዮጵያ ውስጥ የጤና ፕሮግራሞችን፣ የሚስዮናሪ ስልጠናን እና የማህበረሰብ አገልግሎትን ያበረታታል።",
     "why": {
       "title": "ለምን መለገስ?",
-      "body": "ፓሌዥያ ሚሽን በእርስዎ እንደሚሉ አጋሮች ታማኝ ድጋፍ ይሰራል። እያንዳንዱ ስጦታ የተፈጥሮ ጤና ሕክምናን፣ የሚስዮናሪ ስልጠናን፣ የግብርና ስራ-ትምህርትን እና ወንጌልን በሚዲያ ማሰራጨትን ይደግፋል።",
-      "health": "የጤና ኤክስፖ እና የተፈጥሮ ሕክምና ለማግኘት ለማይችሉ ሰዎች",
-      "training": "በፍልዎሃ SDA ቤተክርስቲያን እና በሌሎች የሚስዮናሪ ስልጠና ፕሮግራሞች",
-      "agriculture": "ፋርማችንን እና የማህበረሰብ የእሁድ ገበያዎችን ማዳበር",
+      "body": "ፓሮዥያ ሚሽን በእርስዎ እንደሚሉ አጋሮች ታማኝ ድጋፍ ይሰራል።",
+      "health": "የጤና ኤክስፖ እና የተፈጥሮ ሕክምና",
+      "training": "በፍልዎሃ SDA ቤተክርስቲያን የሚስዮናሪ ስልጠና",
+      "agriculture": "ፋርማችንን እና የማህበረሰብ ገበያዎችን ማዳበር",
       "media": "ክርስትያናዊ ሚዲያ ምርት እና የሥነ-ጽሁፍ ወንጌል"
     },
     "methods": {
       "title": "መለገስ የሚቻሉ መንገዶች",
-      "online": "በመስመር ላይ ይለግሱ",
-      "onlineDesc": "በደህንነቱ የተጠበቀ የመስመር ላይ የመለገስ መድረክ በኩል ይለግሱ።",
-      "bank": "የባንክ ማስተላለፍ",
-      "bankDesc": "በኢትዮጵያ ውስጥ የባንክ ማስተላለፍ ዝርዝሮችን ለማግኘት ያግኙን።",
-      "contact": "ለዝርዝር ያግኙን"
+      "subtitle": "በኢትዮጵያ ውስጥ ወይም internationally የሚስማማዎትን ይምረጡ።",
+      "contact": "ለዝርዝር ያግኙን",
+      "paypal": {
+        "title": "በ PayPal ይለግሱ",
+        "desc": "ከዓለም哪个 corner secure online donation በ PayPal።"
+      },
+      "mobileMoney": {
+        "title": "Mobile Money",
+        "desc": "በ Telebirr፣ CBE Birr ወይም ሌሎች mobile money services በኢትዮጵያ ይላኩ።"
+      },
+      "bank": {
+        "title": "የባንክ ማስተላለፍ",
+        "desc": "በኢትዮጵያ ውስጥ directly transfer። account details ለማግኘት ያግኙን።"
+      },
+      "international": {
+        "title": "International Giving",
+        "desc": "ከ Ethiopia ውጭ? wire transfer፣ Zelle ወይም ሌሎች options ለማግኘት ያግኙን።"
+      }
     },
-    "placeholder": "የመለገስ አገናኝ በቅርቡ ይመጣል — ዛሬ ለመለገስ ያግኙን።"
+    "taxNote": {
+      "title": "ስለ መለገስ � سوالات?",
+      "body": "receipts፣ bank details ወይም guidance ለመስጠት ደስተኞች ነን።"
+    },
+    "placeholder": "የመለገስ አገናኝ በቅርቡ — ዛሬ ለመለገስ ያግኙን።"
   },
   "contact": {
     "title": "ያግኙን",
@@ -226,8 +336,11 @@
   },
   "footer": {
     "tagline": "በኢትዮጵያ በሁሉን አቀፍ አገልግሎት ሕይወቶችን ማስተካከል።",
+    "about": "ስለ እኛ",
     "programs": "ፕሮግራሞች",
     "connect": "ያግኙን",
+    "email": "ኢሜይል",
+    "address": "አድራሻ",
     "rights": "ሁሉም መብቶች የተጠበቁ ናቸው።"
   }
 }

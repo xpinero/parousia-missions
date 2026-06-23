@@ -1,5 +1,6 @@
 import { Hero } from "@/components/home/Hero";
 import { ImpactStats } from "@/components/home/ImpactStats";
+import { UpcomingSchedules } from "@/components/schedules/UpcomingSchedules";
 import { ProgramGrid } from "@/components/home/ProgramGrid";
 import { MinistryHighlights } from "@/components/home/MinistryHighlights";
 import { NewsPreview } from "@/components/home/NewsPreview";
@@ -11,6 +12,7 @@ export default function HomePage() {
     <>
       <Hero />
       <ImpactStats />
+      <UpcomingSchedules />
       <ProgramGrid />
       <MinistryHighlights />
       <NewsPreview />
